@@ -2,6 +2,8 @@
 
 Archive for the article "Event-Coupled Data Loss and Certifiable Silence in Energy-Harvesting Environmental Monitoring" (K. S. Adu-Manu, S. K. Azongo, F. R. Yu).
 
+Archived on Zenodo: https://doi.org/10.5281/zenodo.24877170
+
 ## Contents
 
 - `docs/`: the dated pre-registration of the measurement (K1_PROTOCOL.md, with its clarifications and changes), the calibration and replay protocol with its post hoc changes, the case-study protocol, the frozen confirmation (REPLAY_FREEZE.md) and its one deviation (REPLAY_FREEZE_DEVIATION.md).
