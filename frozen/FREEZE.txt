@@ -1,0 +1,10 @@
+# Frozen 2026-11-28 19:08 before any holdout data were fetched (docs/REPLAY_FREEZE.md). SHA-256:
+341fd42075bae7af8d884a4727cc47188981403ffdb704c4bf2f10083b9af7d8 *frozen/holdout_c1_sample.csv
+a2e32f40f4479862d43bbd292074c8a91294339561347d97a2601843e327c2d5 *frozen/c2_site_table.csv
+48476242330b6d0654aac30af38b2bd9d4e72bafac7ecae6265ea997ac15a92d *frozen/qcal_table.json
+e7a3c54cb5a2b2ec33bab43eceb965885b6c7a12c5325c63c3b5516cca05588f *src/confirm/confirm_replay.py
+27b4af7002cf37e475f1b90821b44c700f41d2fd9d8fb8eeec77387f1f6910f4 *src/confirm/fetch_holdout.py
+e81d0aed0e8e23a49d52f6c7369491c1c432aed823cbaa80f36227673463923d *src/calib/replay.py
+69fa749dba765c992bf8de434ddff0988f07f1ae43e29166e9efaf3e684b48bb *src/k1/fetch_windows.py
+ac69061ca5bf6b3a8073098b8106b9f0cac76420de0ad86e23ada659e818b586 *docs/REPLAY_FREEZE.md
+# In-sample smoke test (K1 data, not a confirmation): H1 PASS (59 cleared, 0 floods), H2 PASS, H3 kappa 1.78 matches K1: results/confirm/smoke/confirm.md

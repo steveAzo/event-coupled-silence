@@ -1,0 +1,146 @@
+regime lam_calm=0.3 lam_event=0.02 K=2 mean_event=10
+  nu=    0: theta calm [b=1..2] 6 3 | theta event 15 9 | S1 0 S2 0 | event-calm [9, 6] | avg age 4.190 P(dark|event) 0.287
+  nu=    5: theta calm [b=1..2] 6 3 | theta event 23 9 | S1 0 S2 0 | event-calm [17, 6] | avg age 4.225 P(dark|event) 0.185
+  nu=   20: theta calm [b=1..2] 9 3 | theta event 46 10 | S1 0 S2 0 | event-calm [37, 7] | avg age 4.446 P(dark|event) 0.053
+  nu=  100: theta calm [b=1..2] 18 3 | theta event - 12 | S1 0 S2 0 | event-calm [43, 9] | avg age 4.762 P(dark|event) 0.010
+  nu= 1000: theta calm [b=1..2] - 3 | theta event - 13 | S1 0 S2 0 | event-calm [0, 10] | avg age 5.050 P(dark|event) 0.000
+regime lam_calm=0.3 lam_event=0.02 K=2 mean_event=33
+  nu=    0: theta calm [b=1..2] 8 3 | theta event 28 17 | S1 0 S2 0 | event-calm [20, 14] | avg age 9.468 P(dark|event) 0.346
+  nu=    5: theta calm [b=1..2] 10 4 | theta event 36 18 | S1 0 S2 0 | event-calm [26, 14] | avg age 9.575 P(dark|event) 0.234
+  nu=   20: theta calm [b=1..2] 13 4 | theta event - 20 | S1 0 S2 0 | event-calm [48, 16] | avg age 10.759 P(dark|event) 0.020
+  nu=  100: theta calm [b=1..2] 32 4 | theta event - 21 | S1 0 S2 0 | event-calm [29, 17] | avg age 10.997 P(dark|event) 0.008
+  nu= 1000: theta calm [b=1..2] - 4 | theta event - 21 | S1 0 S2 0 | event-calm [0, 17] | avg age 11.483 P(dark|event) 0.000
+regime lam_calm=0.3 lam_event=0.02 K=4 mean_event=10
+  nu=    0: theta calm [b=1..4] 7 5 4 2 | theta event 16 10 8 6 | S1 0 S2 0 | event-calm [9, 5, 4, 4] | avg age 3.515 P(dark|event) 0.119
+  nu=    5: theta calm [b=1..4] 7 6 4 2 | theta event 23 11 9 7 | S1 0 S2 0 | event-calm [16, 5, 5, 5] | avg age 3.539 P(dark|event) 0.058
+  nu=   20: theta calm [b=1..4] 10 6 4 2 | theta event 47 12 9 7 | S1 0 S2 0 | event-calm [37, 6, 5, 5] | avg age 3.608 P(dark|event) 0.014
+  nu=  100: theta calm [b=1..4] 19 6 5 2 | theta event - 15 10 7 | S1 0 S2 0 | event-calm [42, 9, 5, 5] | avg age 3.685 P(dark|event) 0.003
+  nu= 1000: theta calm [b=1..4] - 6 5 2 | theta event - 15 10 7 | S1 0 S2 0 | event-calm [0, 9, 5, 5] | avg age 3.771 P(dark|event) 0.000
+regime lam_calm=0.3 lam_event=0.02 K=4 mean_event=33
+  nu=    0: theta calm [b=1..4] 10 8 6 3 | theta event 29 21 17 13 | S1 0 S2 0 | event-calm [19, 13, 11, 10] | avg age 7.476 P(dark|event) 0.159
+  nu=    5: theta calm [b=1..4] 12 9 7 3 | theta event 37 23 18 13 | S1 0 S2 0 | event-calm [25, 14, 11, 10] | avg age 7.528 P(dark|event) 0.102
+  nu=   20: theta calm [b=1..4] 15 9 7 3 | theta event - 26 20 14 | S1 0 S2 0 | event-calm [46, 17, 13, 11] | avg age 8.037 P(dark|event) 0.006
+  nu=  100: theta calm [b=1..4] 34 10 7 3 | theta event - 28 21 14 | S1 0 S2 0 | event-calm [27, 18, 14, 11] | avg age 8.100 P(dark|event) 0.003
+  nu= 1000: theta calm [b=1..4] - 10 7 3 | theta event - 28 21 14 | S1 0 S2 0 | event-calm [0, 18, 14, 11] | avg age 8.276 P(dark|event) 0.000
+regime lam_calm=0.3 lam_event=0.02 K=8 mean_event=10
+  nu=    0: theta calm [b=1..8] 7 6 5 5 5 4 3 2 | theta event 16 11 9 8 7 6 6 5 | S1 0 S2 0 | event-calm [9, 5, 4, 3, 2, 2, 3, 3] | avg age 3.077 P(dark|event) 0.036
+  nu=    5: theta calm [b=1..8] 8 6 6 5 5 4 4 2 | theta event 24 12 9 8 7 6 6 5 | S1 0 S2 0 | event-calm [16, 6, 3, 3, 2, 2, 2, 3] | avg age 3.084 P(dark|event) 0.014
+  nu=   20: theta calm [b=1..8] 10 7 6 5 5 4 4 2 | theta event 47 13 10 8 7 7 6 5 | S1 0 S2 0 | event-calm [37, 6, 4, 3, 2, 3, 2, 3] | avg age 3.101 P(dark|event) 0.003
+  nu=  100: theta calm [b=1..8] 20 7 6 5 5 4 4 2 | theta event - 15 10 9 8 7 6 5 | S1 0 S2 0 | event-calm [41, 8, 4, 4, 3, 3, 2, 3] | avg age 3.119 P(dark|event) 0.001
+  nu= 1000: theta calm [b=1..8] - 7 6 5 5 4 4 2 | theta event - 16 11 9 8 7 6 5 | S1 0 S2 0 | event-calm [0, 9, 5, 4, 3, 3, 2, 3] | avg age 3.141 P(dark|event) 0.000
+regime lam_calm=0.3 lam_event=0.02 K=8 mean_event=33
+  nu=    0: theta calm [b=1..8] 12 10 9 8 7 6 5 3 | theta event 29 22 18 16 14 13 11 9 | S1 0 S2 0 | event-calm [17, 12, 9, 8, 7, 7, 6, 6] | avg age 5.828 P(dark|event) 0.061
+  nu=    5: theta calm [b=1..8] 13 10 9 8 7 6 5 3 | theta event 37 24 20 17 15 13 12 9 | S1 0 S2 0 | event-calm [24, 14, 11, 9, 8, 7, 7, 6] | avg age 5.849 P(dark|event) 0.037
+  nu=   20: theta calm [b=1..8] 17 11 10 8 7 6 5 3 | theta event - 27 21 18 15 14 12 10 | S1 0 S2 0 | event-calm [44, 16, 11, 10, 8, 8, 7, 7] | avg age 6.031 P(dark|event) 0.002
+  nu=  100: theta calm [b=1..8] 36 11 10 8 7 6 5 3 | theta event - 28 22 18 16 14 12 10 | S1 0 S2 0 | event-calm [25, 17, 12, 10, 9, 8, 7, 7] | avg age 6.052 P(dark|event) 0.001
+  nu= 1000: theta calm [b=1..8] - 11 10 9 7 6 5 3 | theta event - 29 22 18 16 14 12 10 | S1 0 S2 0 | event-calm [0, 18, 12, 9, 9, 8, 7, 7] | avg age 6.108 P(dark|event) 0.000
+regime lam_calm=0.3 lam_event=0.1 K=2 mean_event=10
+  nu=    0: theta calm [b=1..2] 5 2 | theta event 11 5 | S1 0 S2 0 | event-calm [6, 3] | avg age 3.613 P(dark|event) 0.279
+  nu=    5: theta calm [b=1..2] 6 2 | theta event 18 6 | S1 0 S2 0 | event-calm [12, 4] | avg age 3.674 P(dark|event) 0.124
+  nu=   20: theta calm [b=1..2] 7 3 | theta event 39 6 | S1 0 S2 0 | event-calm [32, 3] | avg age 3.791 P(dark|event) 0.050
+  nu=  100: theta calm [b=1..2] 14 3 | theta event - 6 | S1 0 S2 0 | event-calm [47, 3] | avg age 4.100 P(dark|event) 0.007
+  nu= 1000: theta calm [b=1..2] - 3 | theta event - 7 | S1 0 S2 0 | event-calm [0, 4] | avg age 4.316 P(dark|event) 0.000
+regime lam_calm=0.3 lam_event=0.1 K=2 mean_event=33
+  nu=    0: theta calm [b=1..2] 6 3 | theta event 14 7 | S1 0 S2 0 | event-calm [8, 4] | avg age 5.483 P(dark|event) 0.302
+  nu=    5: theta calm [b=1..2] 7 3 | theta event 22 7 | S1 0 S2 0 | event-calm [15, 4] | avg age 5.619 P(dark|event) 0.132
+  nu=   20: theta calm [b=1..2] 9 3 | theta event 43 7 | S1 0 S2 0 | event-calm [34, 4] | avg age 6.046 P(dark|event) 0.024
+  nu=  100: theta calm [b=1..2] 17 3 | theta event - 8 | S1 0 S2 0 | event-calm [44, 5] | avg age 6.343 P(dark|event) 0.003
+  nu= 1000: theta calm [b=1..2] - 3 | theta event - 8 | S1 0 S2 0 | event-calm [0, 5] | avg age 6.563 P(dark|event) 0.000
+regime lam_calm=0.3 lam_event=0.1 K=4 mean_event=10
+  nu=    0: theta calm [b=1..4] 6 5 4 2 | theta event 11 8 6 4 | S1 0 S2 0 | event-calm [5, 3, 2, 2] | avg age 3.115 P(dark|event) 0.105
+  nu=    5: theta calm [b=1..4] 7 5 4 2 | theta event 19 9 7 4 | S1 0 S2 0 | event-calm [12, 4, 3, 2] | avg age 3.139 P(dark|event) 0.032
+  nu=   20: theta calm [b=1..4] 8 5 4 2 | theta event 39 9 7 4 | S1 0 S2 0 | event-calm [31, 4, 3, 2] | avg age 3.173 P(dark|event) 0.011
+  nu=  100: theta calm [b=1..4] 14 6 4 2 | theta event - 11 7 5 | S1 0 S2 0 | event-calm [47, 5, 3, 3] | avg age 3.238 P(dark|event) 0.002
+  nu= 1000: theta calm [b=1..4] - 6 4 2 | theta event - 11 8 5 | S1 0 S2 0 | event-calm [0, 5, 4, 3] | avg age 3.296 P(dark|event) 0.000
+regime lam_calm=0.3 lam_event=0.1 K=4 mean_event=33
+  nu=    0: theta calm [b=1..4] 7 6 4 2 | theta event 15 12 10 6 | S1 0 S2 0 | event-calm [8, 6, 6, 4] | avg age 4.610 P(dark|event) 0.125
+  nu=    5: theta calm [b=1..4] 8 6 5 2 | theta event 23 13 10 6 | S1 0 S2 0 | event-calm [15, 7, 5, 4] | avg age 4.663 P(dark|event) 0.046
+  nu=   20: theta calm [b=1..4] 10 6 5 2 | theta event 45 14 11 6 | S1 0 S2 0 | event-calm [35, 8, 6, 4] | avg age 4.811 P(dark|event) 0.006
+  nu=  100: theta calm [b=1..4] 18 6 5 2 | theta event - 15 11 6 | S1 0 S2 0 | event-calm [43, 9, 6, 4] | avg age 4.875 P(dark|event) 0.001
+  nu= 1000: theta calm [b=1..4] - 7 5 2 | theta event - 15 11 6 | S1 0 S2 0 | event-calm [0, 8, 6, 4] | avg age 4.940 P(dark|event) 0.000
+regime lam_calm=0.3 lam_event=0.1 K=8 mean_event=10
+  nu=    0: theta calm [b=1..8] 6 5 5 4 4 4 3 2 | theta event 12 8 7 6 6 5 5 4 | S1 0 S2 0 | event-calm [6, 3, 2, 2, 2, 1, 2, 2] | avg age 2.822 P(dark|event) 0.033
+  nu=    5: theta calm [b=1..8] 7 6 5 5 4 4 3 2 | theta event 19 9 8 7 6 5 5 4 | S1 0 S2 0 | event-calm [12, 3, 3, 2, 2, 1, 2, 2] | avg age 2.830 P(dark|event) 0.008
+  nu=   20: theta calm [b=1..8] 8 6 5 5 4 4 3 2 | theta event 40 10 8 7 6 5 5 4 | S1 0 S2 0 | event-calm [32, 4, 3, 2, 2, 1, 2, 2] | avg age 2.838 P(dark|event) 0.002
+  nu=  100: theta calm [b=1..8] 15 6 5 5 4 4 3 2 | theta event - 11 8 7 6 5 5 4 | S1 0 S2 0 | event-calm [46, 5, 3, 2, 2, 1, 2, 2] | avg age 2.850 P(dark|event) 0.000
+  nu= 1000: theta calm [b=1..8] - 6 5 5 4 4 3 2 | theta event - 12 8 7 6 6 5 4 | S1 0 S2 0 | event-calm [0, 6, 3, 2, 2, 2, 2, 2] | avg age 2.865 P(dark|event) 0.000
+regime lam_calm=0.3 lam_event=0.1 K=8 mean_event=33
+  nu=    0: theta calm [b=1..8] 8 7 6 6 5 5 4 2 | theta event 16 12 11 10 9 8 7 5 | S1 0 S2 0 | event-calm [8, 5, 5, 4, 4, 3, 3, 3] | avg age 3.971 P(dark|event) 0.038
+  nu=    5: theta calm [b=1..8] 9 7 6 6 5 5 4 2 | theta event 24 14 11 10 9 8 7 5 | S1 0 S2 0 | event-calm [15, 7, 5, 4, 4, 3, 3, 3] | avg age 3.991 P(dark|event) 0.014
+  nu=   20: theta calm [b=1..8] 11 7 7 6 5 5 4 2 | theta event 45 15 12 10 9 8 7 5 | S1 0 S2 0 | event-calm [34, 8, 5, 4, 4, 3, 3, 3] | avg age 4.037 P(dark|event) 0.002
+  nu=  100: theta calm [b=1..8] 19 8 7 6 5 5 4 2 | theta event - 15 12 11 9 8 7 5 | S1 0 S2 0 | event-calm [42, 7, 5, 5, 4, 3, 3, 3] | avg age 4.055 P(dark|event) 0.000
+  nu= 1000: theta calm [b=1..8] - 8 7 6 5 5 4 2 | theta event - 16 12 11 9 8 7 5 | S1 0 S2 0 | event-calm [0, 8, 5, 5, 4, 3, 3, 3] | avg age 4.074 P(dark|event) 0.000
+regime lam_calm=0.6 lam_event=0.02 K=2 mean_event=10
+  nu=    0: theta calm [b=1..2] 3 1 | theta event 11 7 | S1 0 S2 0 | event-calm [8, 6] | avg age 2.681 P(dark|event) 0.276
+  nu=    5: theta calm [b=1..2] 3 1 | theta event 19 8 | S1 0 S2 0 | event-calm [16, 7] | avg age 2.731 P(dark|event) 0.131
+  nu=   20: theta calm [b=1..2] 4 1 | theta event 39 9 | S1 0 S2 0 | event-calm [35, 8] | avg age 2.893 P(dark|event) 0.028
+  nu=  100: theta calm [b=1..2] 10 1 | theta event - 9 | S1 0 S2 0 | event-calm [51, 8] | avg age 3.019 P(dark|event) 0.004
+  nu= 1000: theta calm [b=1..2] - 1 | theta event - 10 | S1 0 S2 0 | event-calm [0, 9] | avg age 3.171 P(dark|event) 0.000
+regime lam_calm=0.6 lam_event=0.02 K=2 mean_event=33
+  nu=    0: theta calm [b=1..2] 5 2 | theta event 25 16 | S1 0 S2 0 | event-calm [20, 14] | avg age 7.731 P(dark|event) 0.311
+  nu=    5: theta calm [b=1..2] 5 2 | theta event 33 17 | S1 0 S2 0 | event-calm [28, 15] | avg age 7.818 P(dark|event) 0.215
+  nu=   20: theta calm [b=1..2] 7 2 | theta event 56 18 | S1 0 S2 0 | event-calm [49, 16] | avg age 8.432 P(dark|event) 0.075
+  nu=  100: theta calm [b=1..2] 18 2 | theta event - 19 | S1 0 S2 0 | event-calm [43, 17] | avg age 9.092 P(dark|event) 0.003
+  nu= 1000: theta calm [b=1..2] - 2 | theta event - 20 | S1 0 S2 0 | event-calm [0, 18] | avg age 9.387 P(dark|event) 0.000
+regime lam_calm=0.6 lam_event=0.02 K=4 mean_event=10
+  nu=    0: theta calm [b=1..4] 3 3 2 1 | theta event 12 8 6 5 | S1 0 S2 0 | event-calm [9, 5, 4, 4] | avg age 2.259 P(dark|event) 0.115
+  nu=    5: theta calm [b=1..4] 4 3 2 1 | theta event 19 9 7 5 | S1 0 S2 0 | event-calm [15, 6, 5, 4] | avg age 2.284 P(dark|event) 0.046
+  nu=   20: theta calm [b=1..4] 5 3 2 1 | theta event 40 10 7 6 | S1 0 S2 0 | event-calm [35, 7, 5, 5] | avg age 2.349 P(dark|event) 0.006
+  nu=  100: theta calm [b=1..4] 10 3 2 1 | theta event - 11 8 6 | S1 0 S2 0 | event-calm [51, 8, 6, 5] | avg age 2.375 P(dark|event) 0.001
+  nu= 1000: theta calm [b=1..4] - 3 2 1 | theta event - 12 8 6 | S1 0 S2 0 | event-calm [0, 9, 6, 5] | avg age 2.431 P(dark|event) 0.000
+regime lam_calm=0.6 lam_event=0.02 K=4 mean_event=33
+  nu=    0: theta calm [b=1..4] 6 5 4 1 | theta event 26 19 16 12 | S1 0 S2 0 | event-calm [20, 14, 12, 11] | avg age 5.993 P(dark|event) 0.148
+  nu=    5: theta calm [b=1..4] 7 5 4 1 | theta event 33 21 17 12 | S1 0 S2 0 | event-calm [26, 16, 13, 11] | avg age 6.038 P(dark|event) 0.100
+  nu=   20: theta calm [b=1..4] 9 6 4 1 | theta event 56 24 18 13 | S1 0 S2 0 | event-calm [47, 18, 14, 12] | avg age 6.328 P(dark|event) 0.032
+  nu=  100: theta calm [b=1..4] 20 6 4 2 | theta event - 25 19 13 | S1 0 S2 0 | event-calm [41, 19, 15, 11] | avg age 6.605 P(dark|event) 0.001
+  nu= 1000: theta calm [b=1..4] - 6 4 2 | theta event - 25 19 13 | S1 0 S2 0 | event-calm [0, 19, 15, 11] | avg age 6.709 P(dark|event) 0.000
+regime lam_calm=0.6 lam_event=0.02 K=8 mean_event=10
+  nu=    0: theta calm [b=1..8] 4 3 3 3 3 2 2 1 | theta event 12 8 7 6 5 4 4 3 | S1 0 S2 0 | event-calm [8, 5, 4, 3, 2, 2, 2, 2] | avg age 1.945 P(dark|event) 0.035
+  nu=    5: theta calm [b=1..8] 4 3 3 3 3 2 2 1 | theta event 19 9 7 6 5 4 4 3 | S1 0 S2 0 | event-calm [15, 6, 4, 3, 2, 2, 2, 2] | avg age 1.953 P(dark|event) 0.015
+  nu=   20: theta calm [b=1..8] 5 4 3 3 3 2 2 1 | theta event 40 10 8 6 5 5 4 3 | S1 0 S2 0 | event-calm [35, 6, 5, 3, 2, 3, 2, 2] | avg age 1.973 P(dark|event) 0.002
+  nu=  100: theta calm [b=1..8] 11 4 3 3 3 2 2 1 | theta event - 11 8 6 5 5 4 4 | S1 0 S2 0 | event-calm [50, 7, 5, 3, 2, 3, 2, 3] | avg age 1.980 P(dark|event) 0.000
+  nu= 1000: theta calm [b=1..8] - 4 3 3 3 2 2 1 | theta event - 12 8 7 6 5 4 4 | S1 0 S2 0 | event-calm [0, 8, 5, 4, 3, 3, 2, 3] | avg age 1.995 P(dark|event) 0.000
+regime lam_calm=0.6 lam_event=0.02 K=8 mean_event=33
+  nu=    0: theta calm [b=1..8] 7 6 5 5 4 4 3 1 | theta event 26 20 16 14 12 11 10 8 | S1 0 S2 0 | event-calm [19, 14, 11, 9, 8, 7, 7, 7] | avg age 4.457 P(dark|event) 0.058
+  nu=    5: theta calm [b=1..8] 8 6 6 5 4 4 3 1 | theta event 34 21 17 15 13 11 10 8 | S1 0 S2 0 | event-calm [26, 15, 11, 10, 9, 7, 7, 7] | avg age 4.479 P(dark|event) 0.037
+  nu=   20: theta calm [b=1..8] 10 7 6 5 4 4 3 1 | theta event 57 24 19 16 13 12 10 9 | S1 0 S2 0 | event-calm [47, 17, 13, 11, 9, 8, 7, 8] | avg age 4.592 P(dark|event) 0.011
+  nu=  100: theta calm [b=1..8] 21 7 6 5 4 4 3 1 | theta event - 25 19 16 14 12 11 9 | S1 0 S2 0 | event-calm [40, 18, 13, 11, 10, 8, 8, 8] | avg age 4.686 P(dark|event) 0.000
+  nu= 1000: theta calm [b=1..8] - 7 6 5 4 4 3 1 | theta event - 26 20 16 14 12 11 9 | S1 0 S2 0 | event-calm [0, 19, 14, 11, 10, 8, 8, 8] | avg age 4.721 P(dark|event) 0.000
+regime lam_calm=0.6 lam_event=0.1 K=2 mean_event=10
+  nu=    0: theta calm [b=1..2] 2 1 | theta event 8 4 | S1 0 S2 0 | event-calm [6, 3] | avg age 2.304 P(dark|event) 0.312
+  nu=    5: theta calm [b=1..2] 3 1 | theta event 15 5 | S1 0 S2 0 | event-calm [12, 4] | avg age 2.356 P(dark|event) 0.089
+  nu=   20: theta calm [b=1..2] 4 1 | theta event 34 5 | S1 0 S2 0 | event-calm [30, 4] | avg age 2.483 P(dark|event) 0.014
+  nu=  100: theta calm [b=1..2] 7 1 | theta event - 5 | S1 0 S2 0 | event-calm [54, 4] | avg age 2.563 P(dark|event) 0.003
+  nu= 1000: theta calm [b=1..2] 45 1 | theta event - 6 | S1 0 S2 0 | event-calm [16, 5] | avg age 2.673 P(dark|event) 0.000
+regime lam_calm=0.6 lam_event=0.1 K=2 mean_event=33
+  nu=    0: theta calm [b=1..2] 3 1 | theta event 13 6 | S1 0 S2 0 | event-calm [10, 5] | avg age 4.379 P(dark|event) 0.293
+  nu=    5: theta calm [b=1..2] 3 1 | theta event 21 7 | S1 0 S2 0 | event-calm [18, 6] | avg age 4.514 P(dark|event) 0.122
+  nu=   20: theta calm [b=1..2] 5 1 | theta event 42 7 | S1 0 S2 0 | event-calm [37, 6] | avg age 4.933 P(dark|event) 0.014
+  nu=  100: theta calm [b=1..2] 9 1 | theta event - 7 | S1 0 S2 0 | event-calm [52, 6] | avg age 5.087 P(dark|event) 0.001
+  nu= 1000: theta calm [b=1..2] - 1 | theta event - 7 | S1 0 S2 0 | event-calm [0, 6] | avg age 5.221 P(dark|event) 0.000
+regime lam_calm=0.6 lam_event=0.1 K=4 mean_event=10
+  nu=    0: theta calm [b=1..4] 3 3 2 1 | theta event 8 6 5 3 | S1 0 S2 0 | event-calm [5, 3, 3, 2] | avg age 2.008 P(dark|event) 0.116
+  nu=    5: theta calm [b=1..4] 3 3 2 1 | theta event 15 7 5 4 | S1 0 S2 0 | event-calm [12, 4, 3, 3] | avg age 2.030 P(dark|event) 0.031
+  nu=   20: theta calm [b=1..4] 4 3 2 1 | theta event 35 7 6 4 | S1 0 S2 0 | event-calm [31, 4, 4, 3] | avg age 2.069 P(dark|event) 0.003
+  nu=  100: theta calm [b=1..4] 8 3 2 1 | theta event - 8 6 4 | S1 0 S2 0 | event-calm [53, 5, 4, 3] | avg age 2.082 P(dark|event) 0.001
+  nu= 1000: theta calm [b=1..4] 45 3 2 1 | theta event - 8 6 4 | S1 0 S2 0 | event-calm [16, 5, 4, 3] | avg age 2.113 P(dark|event) 0.000
+regime lam_calm=0.6 lam_event=0.1 K=4 mean_event=33
+  nu=    0: theta calm [b=1..4] 4 3 2 1 | theta event 14 11 9 5 | S1 0 S2 0 | event-calm [10, 8, 7, 4] | avg age 3.640 P(dark|event) 0.122
+  nu=    5: theta calm [b=1..4] 5 3 3 1 | theta event 22 12 10 5 | S1 0 S2 0 | event-calm [17, 9, 7, 4] | avg age 3.710 P(dark|event) 0.041
+  nu=   20: theta calm [b=1..4] 6 4 3 1 | theta event 42 13 10 6 | S1 0 S2 0 | event-calm [36, 9, 7, 5] | avg age 3.848 P(dark|event) 0.005
+  nu=  100: theta calm [b=1..4] 10 4 3 1 | theta event - 13 10 6 | S1 0 S2 0 | event-calm [51, 9, 7, 5] | avg age 3.894 P(dark|event) 0.000
+  nu= 1000: theta calm [b=1..4] - 4 3 1 | theta event - 14 10 6 | S1 0 S2 0 | event-calm [0, 10, 7, 5] | avg age 3.933 P(dark|event) 0.000
+regime lam_calm=0.6 lam_event=0.1 K=8 mean_event=10
+  nu=    0: theta calm [b=1..8] 3 3 3 3 2 2 2 1 | theta event 9 6 5 4 4 3 3 2 | S1 0 S2 0 | event-calm [6, 3, 2, 1, 2, 1, 1, 1] | avg age 1.808 P(dark|event) 0.036
+  nu=    5: theta calm [b=1..8] 4 3 3 3 2 2 2 1 | theta event 15 7 6 5 4 4 3 3 | S1 0 S2 0 | event-calm [11, 4, 3, 2, 2, 2, 1, 2] | avg age 1.815 P(dark|event) 0.008
+  nu=   20: theta calm [b=1..8] 4 3 3 3 2 2 2 1 | theta event 35 7 6 5 4 4 3 3 | S1 0 S2 0 | event-calm [31, 4, 3, 2, 2, 2, 1, 2] | avg age 1.826 P(dark|event) 0.001
+  nu=  100: theta calm [b=1..8] 8 3 3 3 2 2 2 1 | theta event - 8 6 5 4 4 3 3 | S1 0 S2 0 | event-calm [53, 5, 3, 2, 2, 2, 1, 2] | avg age 1.829 P(dark|event) 0.000
+  nu= 1000: theta calm [b=1..8] 45 3 3 3 2 2 2 1 | theta event - 9 6 5 4 4 3 3 | S1 0 S2 0 | event-calm [16, 6, 3, 2, 2, 2, 1, 2] | avg age 1.838 P(dark|event) 0.000
+regime lam_calm=0.6 lam_event=0.1 K=8 mean_event=33
+  nu=    0: theta calm [b=1..8] 5 4 4 3 3 3 2 1 | theta event 14 11 9 8 7 7 6 4 | S1 0 S2 0 | event-calm [9, 7, 5, 5, 4, 4, 4, 3] | avg age 3.019 P(dark|event) 0.049
+  nu=    5: theta calm [b=1..8] 5 4 4 3 3 3 2 1 | theta event 22 12 10 9 8 7 6 4 | S1 0 S2 0 | event-calm [17, 8, 6, 6, 5, 4, 4, 3] | avg age 3.044 P(dark|event) 0.016
+  nu=   20: theta calm [b=1..8] 6 5 4 4 3 3 2 1 | theta event 43 13 11 9 8 7 6 4 | S1 0 S2 0 | event-calm [37, 8, 7, 5, 5, 4, 4, 3] | avg age 3.097 P(dark|event) 0.002
+  nu=  100: theta calm [b=1..8] 11 5 4 4 3 3 2 1 | theta event - 14 11 9 8 7 6 4 | S1 0 S2 0 | event-calm [50, 9, 7, 5, 5, 4, 4, 3] | avg age 3.113 P(dark|event) 0.000
+  nu= 1000: theta calm [b=1..8] - 5 4 4 3 3 2 1 | theta event - 14 11 9 8 7 6 4 | S1 0 S2 0 | event-calm [0, 9, 7, 5, 5, 4, 4, 3] | avg age 3.125 P(dark|event) 0.000
+
+TOTAL {'policies': 120, 'S1 violations': 0, 'S2 violations': 0}

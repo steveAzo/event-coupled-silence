@@ -1,0 +1,41 @@
+\documentclass[tikz,border=1pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{tgheros}
+\renewcommand{\familydefault}{\sfdefault}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\tikzset{
+  b/.style={draw=black, line width=0.5pt, fill=white, align=left, inner xsep=3.5pt, inner ysep=3pt, text width=#1,
+            font=\fontsize{6.6}{7.9}\selectfont},
+  b/.default=6.0cm,
+  xb/.style={b=4.6cm},
+  hb/.style={b=5.0cm},
+  a/.style={-{Triangle[length=3.6pt, width=3pt]}, line width=0.5pt, draw=black},
+}
+\begin{document}
+\begin{tikzpicture}[node distance=7mm]
+
+\node[b, anchor=north west] (s) at (0,0) {\textbf{Measurement sample} (random, fixed seed): 1,200 gauges, 17,724 peak rows (17,722 distinct gauge-dates)};
+\node[b, below=of s] (an) {Analysed: 17,598 peaks at 1,198 gauges; 2 gauges lost all their peaks to the exclusions};
+\node[b, below=20mm of an] (pr) {\textbf{Primary set:} 14,949 non-ice peaks at 1,198 gauges};
+\node[xb, anchor=west] (top) at ($(pr.center) + (3.55cm,0)$) {\textbf{Top-3 stratum:} the three largest analysed peaks of each gauge by published stage, ice-season ones then removed: 3,077 peaks at 1,145 gauges};
+\node[b, below=20mm of pr] (rp) {\textbf{Receiver replay:} comparable non-ice peaks at gauges with at least five: 14,164 windows at 1,103 gauges; 595 dark, of which 242 without an observed exceedance (49 floods)};
+\node[xb, anchor=west] (ex) at ($(s.south)!0.5!(an.north) + (3.55cm,0)$) {Excluded peaks: empty record 95; no control data 22; peak day unknown 9};
+\node[xb, anchor=west] (ice) at ($(an.south)!0.5!(pr.north) + (3.55cm,0)$) {Ice season (December--March north of 40\textdegree\,N), own stratum: 2,649 peaks};
+\node[xb, anchor=west] (nc) at ($(pr.south)!0.5!(rp.north) + (3.55cm,0)$) {Not comparable with the record (not the maximum, or a datum change): 496 peaks; gauges with fewer than five left: 91};
+\node[hb, anchor=north west] (h) at (12.0,0) {\textbf{Held-out gauges:} 1,200 drawn (seed fixed in the freeze) from the 7,849 frame gauges outside the sample; 17,644 peaks};
+\node[hb, below=of h] (han) {Analysed: 17,510 peaks (excluded: empty record 119, no control data 10, peak day unknown 5); non-ice: 14,935};
+\node[hb, below=of han] (hrp) {\textbf{Frozen confirmation:} 233 dark windows without an observed exceedance (62 floods)};
+\node[b=16.95cm, align=center, anchor=south] (frame) at (8.75,0.7) {\textbf{Frame:} 9,049 USGS gauges with at least five annual peaks of gauge height in water years 2008--2025, each with a primary 15-minute stage series covering the peak date with 16 days to spare on each side};
+\draw[a] (s.north |- frame.south) -- (s.north);
+\draw[a] (h.north |- frame.south) -- (h.north);
+\draw[a] (s) -- (an);
+\draw[a] (an) -- (pr);
+\draw[a] (pr) -- (rp);
+\draw[a] (pr.east) -- (top.west);
+\draw[a] ($(s.south)!0.5!(an.north)$) -- (ex.west);
+\draw[a] ($(an.south)!0.5!(pr.north)$) -- (ice.west);
+\draw[a] ($(pr.south)!0.5!(rp.north)$) -- (nc.west);
+\draw[a] (h) -- (han);
+\draw[a] (han) -- (hrp);
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,21 @@
+ACK optimum at unacknowledged charged window states: is the send set over steps c (for each battery b) one contiguous interval,
+and do real (non-tie) violations of 'nondecreasing in c' and 'nondecreasing in b' remain?
+improve: 96 regimes; send set not one interval (real, non-tie gap) in 0
+  improve_steep K=2 d=6 lam_calm=0.05 lam_event=0.1 onset=0.05 end=0.5: rho=[0.05, 0.09, 0.19, 0.37, 0.63, 0.95]
+     b=1: c1:0 c2:0 c3:0 c4:1 c5:1 c6:1
+     b=2: c1:1 c2:0 c3:1 c4:1 c5:1 c6:1
+  improve_steep K=2 d=6 lam_calm=0.6 lam_event=0.1 onset=0.05 end=0.5: rho=[0.05, 0.09, 0.19, 0.37, 0.63, 0.95]
+     b=1: c1:1 c2:0 c3:1 c4:1 c5:1 c6:1
+     b=2: c1:1 c2:1 c3:1 c4:1 c5:1 c6:1
+  improve_steep K=4 d=6 lam_calm=0.6 lam_event=0.0 onset=0.05 end=0.5: rho=[0.05, 0.09, 0.19, 0.37, 0.63, 0.95]
+     b=1: c1:0 c2:0 c3:1 c4:1
+     b=2: c1:1 c2:0 c3:1
+     b=3: c1:1 c2:1
+     b=4: c1:1
+improve_steep: 96 regimes; send set not one interval (real, non-tie gap) in 3
+pass: 96 regimes; send set not one interval (real, non-tie gap) in 0
+
+The 3 improve_steep gap regimes: cost of forcing a single interval (best of: fill the gap, or drop the early sends)
+  K=2 d=6 lam_calm=0.05 lam_event=0.1 end=0.5: optimum 0.917837, best single-interval 0.918014, cost +1.8e-04; early sends happen at full battery: True
+  K=2 d=6 lam_calm=0.6 lam_event=0.1 end=0.5: optimum 0.890953, best single-interval 0.890995, cost +4.2e-05; early sends happen at full battery: False
+  K=4 d=6 lam_calm=0.6 lam_event=0.0 end=0.5: optimum 0.840089, best single-interval 0.840163, cost +7.4e-05; early sends happen at full battery: False

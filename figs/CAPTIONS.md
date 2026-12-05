@@ -1,0 +1,13 @@
+# Draft figure captions (Paper 7)
+
+Built by src/figs/make_figs.py from results/ (vector PDF and 300 dpi PNG in figs/).
+
+Fig. 1. Coupling of data loss to annual flood peaks, 14,949 non-ice peaks at 1,198 randomly drawn USGS gauges. The coupling ratio κ is the rate of dark peak windows (a gap of at least 2 h in the 48 h after the peak date) divided by the rate in 11 same-season control windows; whiskers are site-cluster bootstrap 95% intervals. Filled markers are the strata named in the pre-registration; the test passes through the three largest peaks of each gauge.
+
+Fig. 2. Decisions of four receivers on the 242 dark peak windows whose record never shows the gauge's median annual peak stage; 49 of them were floods by the published peak. Missing-at-random imputation clears every window and misses all 49 floods. The three-way rule with a forecast calibrated on artificial random gaps and Γ = 2, the value set by the K1 odds ratio, clears 64 windows with no flood among them and refers 134 to other evidence.
+
+Fig. 3. Why the forecast must be calibrated. (a) A driftless random-walk forecast, checked on stretches hidden from complete records, is far too confident: stretches it gives less than a 0.1% chance (0.003% on average) still reach the threshold in 3.4% of cases when hidden at random and 15% when the hidden stretch covers the maximum. (b) Share of floods among the windows each rule clears on real blackouts, against the selection bound Γ. With the raw forecast no Γ reaches the stated level; with the calibrated forecast the level holds from Γ = 2, inside the 95% interval of the K1 odds ratio of darkness (shaded).
+
+Fig. 4. Node side on real irradiance. (a) Alarm loss of a trace-driven energy-harvesting node (battery of 24 transmissions, energy-neutral at one report per hour, delivery probability 0.7 during events) at 176 flood onsets near six NREL stations and at calm onsets of the same months. Storm weather doubles the loss of a node that reports greedily; a 3-unit reserve removes most of it. (b) Factor by which a receiver that assumes a known loss mechanism understates the odds of a missed event, (P(L) + η)/P(L), for measured values of η; markers place the three node policies on the curve for η = 3.3%. The better the node, the larger the factor.
+
+Fig. 5. Disaster-scale blackouts. (a) Water level at two NOAA tide gauges during Hurricane Ian: the Naples record ends while the surge is still rising, whereas Fort Myers logs the crest. (b) Share of stream gauges with a gap of at least 2 h during Hurricanes Harvey and Ian and in a window of the same length in the weeks before (McNemar p = 2 × 10^-8 and 7 × 10^-5).

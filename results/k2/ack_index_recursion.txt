@@ -1,0 +1,3 @@
+A  index recursion vs full ACK LP floor (lambda_event = 0): 48 profile-regime pairs, largest gap 7.7e-13
+log-concave     : 3000 random (profile, s, b, convex prices): no-gap (B) violated in 645; send set over steps not an interval (C) in 0
+not log-concave : 3000 random (profile, s, b, convex prices): no-gap (B) violated in 2180; send set over steps not an interval (C) in 2248

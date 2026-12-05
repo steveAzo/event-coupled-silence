@@ -1,0 +1,33 @@
+PART A: bounds on P(E | dark)
+  2000 random forecasts and selections: {'P1 violations': 0, 'P2 violations': 0, 'max gap to sharp upper': np.float64(2.220446049250313e-16)}
+  (P1: monotone selection gives q <= P(E|dark) <= upper; P2: any selection in G(Gamma) stays in [lower, upper]; step selection attains the upper bound exactly)
+
+PART B: Gaussian random walk blackout, decision rule
+  stage threshold c=0.0, last value x0=-1.0, drift mu=0.02/step, sd sigma=0.1/step, alpha=0.05, beta=0.5
+  Gamma | first abstain lag | first alert lag | abstain steps | certified no-alert steps
+      1 | 17 | 50 | 33 | 16
+      2 | 14 | 50 | 36 | 13
+      3 | 13 | 50 | 37 | 12
+      5 | 12 | 50 | 38 | 11
+     10 | 10 | 50 | 40 | 9
+     30 | 9 | 50 | 41 | 8
+  Monte Carlo check of the guarantee (200,000 paths, worst-case step selection):
+    Gamma=1: largest P(E | dark) over all no-alert lags = 0.0453 (target <= 0.05)
+    Gamma=3: largest P(E | dark) over all no-alert lags = 0.0412 (target <= 0.05)
+    Gamma=10: largest P(E | dark) over all no-alert lags = 0.0294 (target <= 0.05)
+  P4: with increments bounded by L_up=0.32, certified horizon h*=3 steps regardless of the blackout mechanism; paths crossing c within h*: 0
+
+PART C: node model, harvest and delivery coupled to the event
+  K=8, age cap 60, P(calm->event)=0.02, P(event->calm)=0.1, harvest {0: 0.6, 1: 0.1}, delivery {0: 0.95, 1: 0.7}
+  greedy (send whenever battery >= 1): avg age 2.756, age | event 6.337, P(dark|event) 0.850, P(dark|calm) 0.410, Gamma_E 2.073, P(event|dark) 0.293
+  reserve 2 (calm: send only if battery > 2; event: greedy): avg age 2.937, age | event 5.388, P(dark|event) 0.680, P(dark|calm) 0.025, Gamma_E 27.400, P(event|dark) 0.846
+  reserve 4 (calm: send only if battery > 4; event: greedy): avg age 3.157, age | event 4.715, P(dark|event) 0.551, P(dark|calm) 0.020, Gamma_E 27.400, P(event|dark) 0.846
+  reserve 6 (calm: send only if battery > 6; event: greedy): avg age 3.385, age | event 4.202, P(dark|event) 0.450, P(dark|calm) 0.016, Gamma_E 27.400, P(event|dark) 0.846
+  Constrained MDP: minimise average age subject to P(dark | event) <= g (linear in the occupation measure):
+    g=None: avg age 1.808, age | event 2.950, P(dark|event) 0.036, P(dark|calm) 0.004, Gamma_E 9.592, P(event|dark) 0.657, randomised states 0
+    g=0.3: avg age 1.808, age | event 2.950, P(dark|event) 0.036, P(dark|calm) 0.004, Gamma_E 9.593, P(event|dark) 0.657, randomised states 0
+    g=0.2: avg age 1.808, age | event 2.950, P(dark|event) 0.036, P(dark|calm) 0.004, Gamma_E 9.593, P(event|dark) 0.657, randomised states 0
+    g=0.1: avg age 1.808, age | event 2.950, P(dark|event) 0.036, P(dark|calm) 0.004, Gamma_E 9.593, P(event|dark) 0.657, randomised states 0
+    g=0.05: avg age 1.808, age | event 2.950, P(dark|event) 0.036, P(dark|calm) 0.004, Gamma_E 9.593, P(event|dark) 0.657, randomised states 1
+    g=0.02: avg age 1.810, age | event 3.027, P(dark|event) 0.020, P(dark|calm) 0.002, Gamma_E 8.159, P(event|dark) 0.620, randomised states 2
+

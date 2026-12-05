@@ -1,0 +1,50 @@
+# Raw public data: downloaded by the fetch scripts, not redistributed (about 3 GB)
+data/k1/cont/
+data/k1/raw/
+data/holdout/
+data/cases/cont/
+data/cases/coops/
+data/pilot/
+data/*.log
+data/midc/
+
+# Literature: copyrighted PDFs, extracted text, search corpus
+papers/
+
+# Manuscript: goes to the journal, not the repo
+draft/
+
+# Internal planning, review correspondence, and documents for the professors
+PAPER7_SCOPING.md
+docs/*
+!docs/K1_PROTOCOL.md
+!docs/CALIBRATION_REPLAY_PROTOCOL.md
+!docs/CALIBRATION_REPLAY_RESULTS.md
+!docs/CASE_STUDIES_PROTOCOL.md
+!docs/CASE_STUDIES_RESULTS.md
+!docs/REPLAY_FREEZE.md
+!docs/REPLAY_FREEZE_DEVIATION.md
+
+# Machine-specific runners
+resume_*.ps1
+
+# Logs and scratch output
+*.log
+*.err
+*.out
+results/confirm_smoke.*
+
+# Python and OS
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Staging folder (its README becomes the repo README)
+zenodo/
+
+# Scripts not needed to reproduce the paper
+src/build_summary_docx.py
+src/lit/
+src/pilot/

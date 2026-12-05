@@ -1,0 +1,28 @@
+ACK degrade: 96 regimes; resumes after a voluntary stop in 0; stop decision not monotone in battery in 3; randomised in 0
+no-ACK degrade (lambda_event 0.1): 48 regimes; not a threshold in battery in 1; reserve falls as more success probability is bought in 4
+ACK steep: 96 regimes; resumes after a voluntary stop in 0; stop decision not monotone in battery in 4; randomised in 0
+no-ACK steep (lambda_event 0.1): 48 regimes; not a threshold in battery in 1; reserve falls as more success probability is bought in 4
+
+ACK battery-monotonicity violations: does forcing the monotone action change the loss? (a tie if not)
+  degrade K=2 d=6 lam_calm=0.05 lam_event=0.1 onset=0.05 end=0.1: optimum 0.123515, monotone-forced 0.123515, difference -4.2e-09; violating states [(1, 5)], their occupation ['6.8e-09']
+  degrade K=4 d=6 lam_calm=0.3 lam_event=0.1 onset=0.05 end=0.1: optimum 0.016719, monotone-forced 0.016719, difference 4.6e-08; violating states [(3, 5)], their occupation ['2.8e-09']
+  degrade K=4 d=6 lam_calm=0.6 lam_event=0.1 onset=0.05 end=0.1: optimum 0.016126, monotone-forced 0.016126, difference 5.1e-08; violating states [(3, 5)], their occupation ['2.9e-09']
+  steep K=2 d=6 lam_calm=0.6 lam_event=0.1 onset=0.05 end=0.5: optimum 0.039410, monotone-forced 0.039410, difference 7.5e-07; violating states [(1, 4)], their occupation ['1.1e-07']
+  steep K=4 d=6 lam_calm=0.3 lam_event=0.1 onset=0.05 end=0.5: optimum 0.036724, monotone-forced 0.036725, difference 5.8e-07; violating states [(3, 4)], their occupation ['1.0e-07']
+  steep K=4 d=6 lam_calm=0.6 lam_event=0.1 onset=0.05 end=0.5: optimum 0.036326, monotone-forced 0.036327, difference 7.1e-07; violating states [(3, 4)], their occupation ['1.1e-07']
+  steep K=4 d=6 lam_calm=0.6 lam_event=0.1 onset=0.3 end=0.5: optimum 0.038825, monotone-forced 0.038825, difference 6.6e-08; violating states [(3, 4), (3, 5)], their occupation ['3.6e-07', '1.8e-07']
+
+no-ACK (lambda_event = 0.1) violations: occupation of violating states and effect of forcing the monotone action
+  degrade K=2 d=6 lam_calm=0.6 onset=0.3 end=0.5: optimum 0.120096, forced 0.120135, battery-violations 0, q-violations 1, occupations ['3.4e-08', '7.2e-04']
+  degrade K=4 d=4 lam_calm=0.6 onset=0.05 end=0.5: optimum 0.063943, forced 0.063943, battery-violations 0, q-violations 1, occupations ['5.7e-07', '6.3e-08']
+  degrade K=4 d=6 lam_calm=0.3 onset=0.05 end=0.5: optimum 0.064454, forced 0.064454, battery-violations 0, q-violations 2, occupations ['5.5e-07', '6.2e-08']
+  degrade K=4 d=6 lam_calm=0.6 onset=0.05 end=0.5: optimum 0.059174, forced 0.059174, battery-violations 0, q-violations 2, occupations ['2.6e-07', '2.9e-08']
+  degrade K=4 d=6 lam_calm=0.6 onset=0.3 end=0.1: optimum 0.041593, forced 0.041593, battery-violations 1, q-violations 0, occupations ['3.8e-02', '4.1e-03']
+  steep K=2 d=6 lam_calm=0.3 onset=0.05 end=0.1: optimum 0.049703, forced 0.049703, battery-violations 0, q-violations 4, occupations ['1.6e-07', '1.7e-02', '1.8e-03', '2.0e-04']
+  steep K=2 d=6 lam_calm=0.6 onset=0.05 end=0.1: optimum 0.040681, forced 0.040695, battery-violations 1, q-violations 6, occupations ['1.5e-05', '1.9e-05', '2.1e-06', '2.5e-07', '3.1e-08', '3.7e-05']
+  steep K=2 d=6 lam_calm=0.6 onset=0.05 end=0.5: optimum 0.049240, forced 0.04924, battery-violations 0, q-violations 3, occupations ['1.7e-07', '1.9e-08', '3.8e-07', '4.2e-08']
+  steep K=4 d=6 lam_calm=0.6 onset=0.05 end=0.5: optimum 0.037161, forced 0.037161, battery-violations 0, q-violations 1, occupations ['2.1e-07', '2.4e-08']
+
+Separate forcing in the two regimes with a real effect:
+  degrade K=2 d=6: optimum 0.1200960; force battery-threshold only 0.1200960 (+0.0e+00); force reserve-ordering in q only 0.1200961 (+1.0e-08); q-violating states [(1, 2, 5, 0.1248)]
+  steep K=2 d=6: optimum 0.0406810; force battery-threshold only 0.0406806 (-4.0e-07); force reserve-ordering in q only 0.0406806 (-4.0e-07); q-violating states [(1, 2, 5, 0.4003125)]

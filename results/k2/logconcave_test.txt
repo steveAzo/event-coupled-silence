@@ -1,0 +1,7 @@
+log-concave     : 320 profile-regime pairs; optimum with a real gap (not an interval) in 0
+not log-concave : 320 profile-regime pairs; optimum with a real gap (not an interval) in 209
+examples with gaps:
+  ('not log-concave', [np.float64(0.388), np.float64(0.374), np.float64(0.438), np.float64(0.836), np.float64(0.564)], 2, 0.05, 0.1, 0.05, 0.1)
+  ('not log-concave', [np.float64(0.457), np.float64(0.476), np.float64(0.033), np.float64(0.52), np.float64(0.211)], 2, 0.05, 0.1, 0.05, 0.4)
+  ('not log-concave', [np.float64(0.457), np.float64(0.476), np.float64(0.033), np.float64(0.52), np.float64(0.211)], 2, 0.6, 0.1, 0.05, 0.4)
+  ('not log-concave', [np.float64(0.457), np.float64(0.476), np.float64(0.033), np.float64(0.52), np.float64(0.211)], 4, 0.05, 0.0, 0.05, 0.4)
